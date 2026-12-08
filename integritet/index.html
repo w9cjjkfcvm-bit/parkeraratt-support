@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integritetspolicy för ParkeraRätt på iPhone</title>
+<style>
+:root { --ink:#142a45; --text:#324253; --accent:#096873; --rule:#d8e1de; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--text); background:#fcfbf8; font:1rem/1.72 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+.wrap { width:min(68rem,calc(100% - 3rem)); margin-inline:auto; }
+.brand { display:flex; align-items:center; gap:.7rem; font-size:1.16rem; font-weight:740; color:var(--ink); letter-spacing:-.03em; padding-block:1.15rem; }
+.mark { display:grid; place-items:center; width:2.1rem; height:2.1rem; border-radius:.6rem; background:var(--accent); color:white; font-size:1.4rem; line-height:1; }
+.hero { background:#e9f2ef; border-block:1px solid var(--rule); padding:clamp(2rem,5vw,4rem) 0; }
+h1,h2 { color:var(--ink); text-wrap:balance; }
+h1 { margin:0; font:600 clamp(2.2rem,6.2vw,4.6rem)/1.08 "Charter",Georgia,serif; letter-spacing:-.047em; overflow-wrap:anywhere; }
+.meta { margin:.85rem 0 0; color:#465f65; font-size:.91rem; }
+.lead { font-size:clamp(1.05rem,2vw,1.22rem); line-height:1.6; max-width:64ch; margin:1.4rem 0 0; }
+.layout { display:grid; grid-template-columns:minmax(12rem,15rem) minmax(0,43rem); gap:clamp(2rem,6vw,6rem); padding-block:3rem 5rem; }
+nav { align-self:start; border-left:2px solid #acc9c4; padding-left:1rem; }
+nav strong { color:var(--ink); font-size:.92rem; }
+nav ul { list-style:none; padding:0; margin:.6rem 0 0; }
+nav a { display:block; padding:.3rem 0; font-size:.91rem; color:#355561; text-decoration:none; }
+nav a:hover { text-decoration:underline; }
+section + section { border-top:1px solid var(--rule); margin-top:2rem; padding-top:2rem; }
+h2 { margin:0 0 .85rem; font-size:clamp(1.35rem,2.4vw,1.75rem); line-height:1.25; letter-spacing:-.025em; scroll-margin-top:1.25rem; }
+p { margin:0 0 .9rem; }
+section p:last-child { margin-bottom:0; }
+a { color:var(--accent); text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.kontaktuppgifter { font-size:.8125rem; line-height:1.6; }
+#kontakt { font-size:1.12rem; }
+@media(min-width:55rem) and (min-height:36rem) { nav { position:sticky; top:1.8rem; } }
+@media(max-width:54rem) {
+  .wrap { width:min(43rem,calc(100% - 2.5rem)); }
+  .layout { grid-template-columns:1fr; gap:2rem; padding-block:2rem 3rem; }
+  nav ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap:0 1rem; }
+}
+@media print {
+  body,.hero { background:white; color:black; }
+  .wrap { width:100%; } .hero { padding:1rem 0; }
+  .layout { display:block; padding:1.5rem 0; } nav { display:none; }
+  h2 { break-after:avoid; } p { orphans:3; widows:3; }
+}
+</style>
+</head>
+<body>
+<header class="wrap brand"><span class="mark" aria-hidden="true">P</span>ParkeraRätt</header>
+<main>
+<div class="hero"><div class="wrap">
+<h1>Integritetspolicy</h1>
+<p class="meta">iPhone och supportwebbplatsen · Version 8 december 2026</p>
+<p class="lead">Du kan använda ParkeraRätt utan konto. Din sparade parkering, dina favoriter och dina påminnelser lagras på din iPhone. När du öppnar kartan eller hämtar aktuella parkeringsregler behöver telefonen däremot kontakta de tjänster som levererar informationen.</p>
+</div></div>
+<div class="wrap layout">
+<nav aria-label="Innehåll"><strong>På den här sidan</strong><ul>
+<li><a href="#position">Position och påminnelser</a></li>
+<li><a href="#karta">Karta och parkeringsregler</a></li>
+<li><a href="#skylt">Skanna en skylt</a></li>
+<li><a href="#premium">Premiumköp</a></li>
+<li><a href="#support">Support och betatest</a></li>
+<li><a href="#lagring">Ändamål och lagring</a></li>
+<li><a href="#rattigheter">Dina rättigheter</a></li>
+<li><a href="#kontakt">Kontakt och ansvarig</a></li>
+</ul></nav>
+<article aria-label="Integritetspolicy för ParkeraRätt">
+<section><h2 id="position">Din position och dina påminnelser</h2>
+<p>Du kan söka efter en gata utan att ge appen tillgång till din plats. Om du väljer att visa din position använder appen den för att hitta gator i närheten. När du sparar bilen lagrar appen plats, gatusida och tider lokalt. Påminnelser schemaläggs på telefonen. Gatunamn och tider kan synas på låsskärmen beroende på dina notisinställningar.</p>
+<p>Om du slår på parkeringsförslag använder telefonen position, tid, hastighet och positionens noggrannhet för att upptäcka när du kan ha parkerat. Med bakgrundsbehörighet kan det ske även när appen inte är öppen. Vid bearbetningen behåller appen upp till 600 positionsprover från de senaste 45 minuterna. Om bearbetningen pausas kan äldre prover ligga kvar tills den återupptas. Stäng av parkeringsförslag i appen för att radera detektorns sparade prover. Du kan också ändra platsbehörighet och notiser i iPhones inställningar.</p>
+</section>
+<section><h2 id="karta">Vad skickas när du använder kartan?</h2>
+<p>OpenFreeMap tar emot din IP-adress och förfrågningar om de kartdelar som telefonen ska visa. Du kan själv ha sökt efter området. Om du centrerar kartan på din position kan kartdelarna också ge en uppfattning om var du befinner dig.</p>
+<p>OpenFreeMap uppger att de vanliga åtkomstloggarna saknar IP-adresser. Vid fel kan IP-adressen och den begärda kartadressen sparas i upp till sju dagar. Vid en säkerhetsincident kan leverantören tillfälligt logga IP-adresser i upp till 30 dagar. OpenFreeMap uppger att loggservrarna finns i Tyskland och Finland och att Cloudflare kan användas för leverans av kartan. <a href="https://openfreemap.org/privacy/">OpenFreeMaps integritetspolicy</a></p>
+<p>För att hämta aktuella regler kan appen kontakta ParkeraRätts regelserver hos Hetzner. Servern tar emot anslutningens IP-adress. Vid uppslag för en bestämd gatusträcka skickas sträckans identifierare. Vid ett tekniskt fel kan den begärda sökvägen förekomma i en driftlogg. Sådana uppgifter kan visa vilken gata uppslaget gällde. Om du väljer vägbeskrivning öppnas Apple Kartor med destinationens koordinater. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple om Kartor och integritet</a></p>
+</section>
+<section><h2 id="skylt">När du skannar en parkeringsskylt</h2>
+<p>Skylttexten läses på din iPhone med Apple Vision. Fotot och den avlästa texten stannar på telefonen under skanningen. En tillfällig bildfil kan finnas kvar i appens lagring. Om du väljer en bild ur ditt eget bildbibliotek finns originalet kvar där tills du själv raderar det.</p>
+</section>
+<section><h2 id="premium">När du köper Premium</h2>
+<p>Apple hanterar betalningen. ParkeraRätt får uppgifter om produkten och prenumerationen för att kunna låsa upp Premium, visa ett berättigat erbjudande eller återställa ett köp. Prenumerationens status, eventuellt slutdatum och tidpunkten för senaste kontrollen sparas på telefonen. Regelservern får inga köpuppgifter från appen och ParkeraRätt får inte tillgång till ditt kortnummer. Du hanterar prenumerationen via ditt Apple-konto. <a href="https://www.apple.com/se/legal/privacy/">Apples integritetspolicy</a></p>
+</section>
+<section><h2 id="support">Support, webbplats och betatest</h2>
+<p>Om du mejlar supporten behandlas din mejladress, ditt meddelande och eventuella bilagor i Gmail för att besvara frågan eller utreda en reklamation. Vid ett fel i en parkeringsregel räcker det ofta med gata, gatusida och tidpunkt. Utelämna gärna registreringsnummer och andra personuppgifter som saknar betydelse för frågan.</p>
+<p>Supportwebbplatsen använder GitHub Pages. Vid besök behandlar GitHub bland annat IP-adressen av säkerhetsskäl. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub om uppgifter vid besök på webbplatsen</a></p>
+<p>Om du deltar i ett betatest via TestFlight kan Apple dela uppgifter om testversion, enhet, krascher och feedback med ParkeraRätt för felsökning. Vid en personlig inbjudan kan även namn och mejladress synas. Du väljer själv vad du skickar som feedback. <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple om TestFlight och integritet</a></p>
+</section>
+<section><h2 id="lagring">Varför uppgifterna behandlas och hur länge</h2>
+<p>För att leverera den funktion du begär, till exempel visa en karta, hämta en regel eller ge dig tillgång till köpt Premium, behandlar ParkeraRätt de uppgifter som behövs för att fullgöra avtalet med dig. Du väljer själv om du vill aktivera funktioner som behöver plats eller kamera. Behörigheterna kan ändras i telefonens inställningar.</p>
+<p>Vid drift, säkerhetsarbete och felsökning är grunden vårt berättigade intresse av att hålla tjänsten tillgänglig och utreda fel. För allmänna supportfrågor är intresset att kunna svara den som har kontaktat oss. När vi hanterar en reklamation behandlar vi de uppgifter som behövs för att fullgöra avtalet och tillämpliga rättsliga skyldigheter.</p>
+<p>Du kan avsluta en sparad parkering och ta bort favoriter och egna påminnelser i appen. Kopior i en säkerhetskopia av din iPhone hanteras genom telefonens inställningar. För ett supportärende beror behovet av lagring på när frågan är löst och om underlag behövs för en pågående reklamation eller ett rättsligt krav. För driftloggar beror behovet på hur länge uppgifterna behövs för att upptäcka och utreda tekniska fel eller säkerhetsincidenter.</p>
+</section>
+<section><h2 id="rattigheter">Dina rättigheter</h2>
+<p>Du kan begära att få veta vilka personuppgifter ParkeraRätt behandlar om dig och få en kopia. Du kan också begära rättelse, radering, begränsning eller, när villkoren är uppfyllda, dataportabilitet. Du kan invända mot behandling som bygger på berättigat intresse. För att använda dina rättigheter eller fråga om en leverantör och var den behandlar uppgifter, mejla <a href="mailto:parkeraratt.support@gmail.com">parkeraratt.support@gmail.com</a>. Ange vilken kontakt eller händelse frågan gäller så att vi kan hitta rätt underlag.</p>
+<p>Du kan lämna klagomål till <a href="https://www.imy.se/privatperson/utfora-arenden/lamna-ett-klagomal/">Integritetsskyddsmyndigheten (IMY)</a>.</p>
+</section>
+<section><h2 id="kontakt">Kontakt och personuppgiftsansvarig</h2>
+<p class="kontaktuppgifter">William Svärd karphed driver ParkeraRätt som enskild näringsidkare och är personuppgiftsansvarig för den behandling han bestämmer över. För integritetsfrågor och begäran om dina uppgifter kan du skriva till <a href="mailto:parkeraratt.support@gmail.com">parkeraratt.support@gmail.com</a>.</p>
+</section>
+</article></div>
+</main></body></html>
